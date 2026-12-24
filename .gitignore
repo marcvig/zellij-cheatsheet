@@ -10,3 +10,7 @@
 # local AI/dev notes (not for the public repo)
 CLAUDE.md
 AGENTS.md
+
+# cf / Wrangler build output
+node_modules/
+.cloudflare/
