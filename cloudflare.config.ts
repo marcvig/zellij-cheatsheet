@@ -13,8 +13,9 @@ export default defineConfig({
 		triggers: [
 			triggers.fetch({ pattern: "*.zellijcheatsheet.dev/*", zone: "zellijcheatsheet.dev" }),
 		],
-		// Both default to false once a domain or route is set. Keep them on.
+		// Defaults to false once a domain is set. Keep it on.
 		workersDev: true,
-		previewUrls: true,
+		// Keep false: preview URLs also serve old versions, and some of those published the whole repo.
+		previewUrls: false,
 	},
 });
